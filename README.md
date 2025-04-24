@@ -1,6 +1,6 @@
 # Web Development Final Project - *Hobby Hub*
 
-Submitted by: **Rahul Jhagroosingh**
+Submitted by: **Rudra Jhagroosingh**
 
 This web app: **Hobby Hub**
 
