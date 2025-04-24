@@ -10,7 +10,7 @@ Time spent: **12** hours spent in total
 https://dynamic-twilight-fe7a27.netlify.app/
 
 ## YouTube link
-https://www.youtube.com/watch?v=HRDBzi3d2EY
+
 
 ## Required Features
 
