@@ -55,7 +55,7 @@ GIF created with ...
 [Kap](https://getkap.co/) for macOS
 [ScreenToGif](https://www.screentogif.com/) for Windows
 [peek](https://github.com/phw/peek) for Linux. -->
-
+![](Untitledvideo-MadewithClipchamp3-ezgif.com-video-to-gif-converter.gif)
 ## Notes
 
 Describe any challenges encountered while building the app.
